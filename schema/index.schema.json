@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-daily-brief:index:1",
+  "title": "AI 每日简报历史索引（index.json）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "latest", "dates", "updated_at"],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "latest": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "最新一期简报的日期，对应 data/latest.json。"
+    },
+    "dates": {
+      "type": "array",
+      "uniqueItems": true,
+      "description": "可回看的全部日期，倒序排列；对应 data/archive/YYYY-MM-DD.json。",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "索引最后更新时间，ISO 8601，带 +08:00 偏移。"
+    }
+  }
+}

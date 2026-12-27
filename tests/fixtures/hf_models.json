@@ -1,0 +1,21 @@
+[
+  {
+    "id": "acme/rocket-7b",
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "likes": 1234,
+    "downloads": 56789,
+    "trendingScore": 456,
+    "tags": ["transformers", "license:apache-2.0", "text-generation"],
+    "createdAt": "2026-12-20T12:00:00Z"
+  },
+  {
+    "id": "acme/vision-small",
+    "pipeline_tag": "image-text-to-text",
+    "likes": 12,
+    "downloads": 34,
+    "createdAt": "2026-12-26T00:00:00Z"
+  },
+  {"id": "invalid-without-slash"},
+  {"id": "acme/rocket-7b"}
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "paper": {
+      "id": "2612.01234",
+      "title": "Efficient Long Context Attention",
+      "summary": "We introduce a sparse attention method for long-context language models with linear memory.",
+      "publishedAt": "2026-12-18T15:00:00Z",
+      "upvotes": 88
+    },
+    "publishedAt": "2026-12-19T01:00:00Z",
+    "title": "Efficient Long Context Attention"
+  },
+  {
+    "title": "Top Level Paper",
+    "summary": "A paper whose metadata is provided only at the top level of the item.",
+    "publishedAt": "2026-12-20T00:00:00Z",
+    "upvotes": 5,
+    "paper": {"id": "2612.05678"}
+  },
+  {"id": "", "title": "Invalid without id"}
+]

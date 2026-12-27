@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+android/.idea/
+android/.kotlin/
+*.iml
+*.apk
+*.aab
+android/*.log
+android/sdk-packages.txt
+dist/
+
+# 签名与本地密钥：绝不提交
+*.jks
+*.keystore
+keystore.properties
+android/keystore/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.tmp/

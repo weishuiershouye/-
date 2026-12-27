@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "lookback_days": 4,
+  "candidate_limit": 100,
+  "min_items": 5,
+  "max_items": 10,
+  "llm": {
+    "model": "deepseek-flash",
+    "api_base": "https://api.deepseek.com",
+    "max_retries": 3,
+    "max_tokens": 8192,
+    "timeout_seconds": 120
+  },
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "type": "feed",
+      "url": "https://openai.com/news/rss.xml",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "google_ai",
+      "name": "Google AI Blog",
+      "type": "feed",
+      "url": "https://blog.google/technology/ai/rss/",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "type": "feed",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "anthropic_news",
+      "name": "Anthropic News",
+      "type": "html_links",
+      "url": "https://www.anthropic.com/news",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub Trending",
+      "type": "github_trending",
+      "url": "https://github.com/trending?since=daily",
+      "category_hint": "开源",
+      "enabled": true,
+      "max_items": 10
+    },
+    {
+      "id": "hf_trending_models",
+      "name": "Hugging Face 热门模型",
+      "type": "hf_models",
+      "url": "{hf_base}/api/models?sort=trendingScore&direction=-1&limit=8",
+      "category_hint": "开源",
+      "enabled": true,
+      "max_items": 8
+    },
+    {
+      "id": "hf_daily_papers",
+      "name": "Hugging Face Daily Papers",
+      "type": "hf_papers",
+      "url": "{hf_base}/api/daily_papers?limit=8",
+      "category_hint": "论文",
+      "enabled": true,
+      "max_items": 8
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "type": "feed",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "techcrunch_startups",
+      "name": "TechCrunch Startups",
+      "type": "feed",
+      "url": "https://techcrunch.com/category/startups/feed/",
+      "category_hint": "融资",
+      "enabled": true,
+      "max_items": 4
+    },
+    {
+      "id": "crunchbase_news",
+      "name": "Crunchbase News",
+      "type": "feed",
+      "url": "https://news.crunchbase.com/feed/",
+      "category_hint": "融资",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "type": "feed",
+      "url": "https://www.qbitai.com/feed",
+      "category_hint": "模型发布",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "whitehouse",
+      "name": "The White House",
+      "type": "feed",
+      "url": "https://www.whitehouse.gov/news/feed/",
+      "category_hint": "政策",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "nist",
+      "name": "NIST News",
+      "type": "feed",
+      "url": "https://www.nist.gov/news-events/news/rss.xml",
+      "category_hint": "政策",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "eu_digital",
+      "name": "EU Digital Strategy",
+      "type": "feed",
+      "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+      "category_hint": "政策",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "uk_dsit",
+      "name": "UK DSIT",
+      "type": "feed",
+      "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-science-innovation-and-technology",
+      "category_hint": "政策",
+      "enabled": true,
+      "max_items": 5
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-daily-brief:latest:1",
+  "title": "AI 每日简报数据（latest.json 与归档共用）",
+  "description": "字段由 scripts/fetch_news.py（daily_brief 流水线）生成，Android App 通过相同结构读取；日期一律按北京时间。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "date",
+    "generated_at",
+    "timezone",
+    "model",
+    "items",
+    "meta"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "description": "数据结构版本；不兼容修改时递增。"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "简报所属日期，格式 YYYY-MM-DD，按北京时间（Asia/Shanghai）计算。"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "实际生成时间，ISO 8601，带 +08:00 偏移。"
+    },
+    "timezone": {
+      "const": "Asia/Shanghai"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "description": "本次生成摘要使用的模型名，例如 deepseek-flash。"
+    },
+    "items": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 10,
+      "description": "当天精选的 5~10 条资讯；同一期内 id 与 url 均不重复。",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_count",
+        "selected_count",
+        "sources_ok",
+        "sources_failed",
+        "sources"
+      ],
+      "properties": {
+        "candidate_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "送入模型筛选的候选资讯总数。"
+        },
+        "selected_count": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 10,
+          "description": "最终入选条数，与 items 长度一致。"
+        },
+        "sources_ok": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "本次抓取成功的来源数。"
+        },
+        "sources_failed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "本次抓取失败或结果被判定为空的来源数。"
+        },
+        "sources": {
+          "type": "array",
+          "description": "每个启用来源的抓取结果，失败原因只记录简短错误信息，不包含任何密钥。",
+          "items": {
+            "$ref": "#/$defs/source_health"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "category": {
+      "type": "string",
+      "enum": ["模型发布", "开源", "融资", "论文", "政策"]
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "summary",
+        "category",
+        "source",
+        "source_id",
+        "url",
+        "published_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "由代码根据规范化原文链接计算 SHA-1 前 16 位，用作收藏与历史合并的稳定主键。"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "中文标题；专有名词与模型名可保留英文。"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 800,
+          "description": "中文摘要，只能基于抓取到的原文标题、摘要或仓库元数据，禁止补充或编造。"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "来源展示名，例如 OpenAI News、GitHub Trending、Hugging Face。"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$",
+          "maxLength": 60,
+          "description": "config/sources.json 中来源的稳定 id。"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "原文链接，由代码从抓取结果带入，模型不参与生成。"
+        },
+        "published_at": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "原文发布时间（ISO 8601，统一为 +08:00 或 UTC）；来源没有提供时为 null。"
+        }
+      }
+    },
+    "source_health": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "ok", "fetched", "error"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "fetched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "error": {
+          "type": ["string", "null"],
+          "maxLength": 300
+        }
+      }
+    }
+  }
+}

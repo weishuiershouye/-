@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-daily-brief:sources-config:1",
+  "title": "AI 每日简报来源与生成配置（config/sources.json）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "lookback_days", "candidate_limit", "min_items", "max_items", "llm", "sources"],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "lookback_days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30,
+      "description": "只保留发布时间在该天数以内的条目；没有发布时间的条目由脚本按来源决定是否保留。"
+    },
+    "candidate_limit": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 200,
+      "description": "送入模型的最大候选条数。"
+    },
+    "min_items": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "max_items": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "llm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "api_base", "max_retries", "max_tokens", "timeout_seconds"],
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "default": "deepseek-flash",
+          "description": "DeepSeek 模型名；默认 deepseek-flash，可通过环境变量 DEEPSEEK_MODEL 覆盖。"
+        },
+        "api_base": {
+          "type": "string",
+          "pattern": "^https://",
+          "default": "https://api.deepseek.com",
+          "description": "DeepSeek API 基础地址（不含 /chat/completions）。"
+        },
+        "max_retries": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "模型返回不合格时最多尝试次数（含首次）。"
+        },
+        "max_tokens": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 32768
+        },
+        "timeout_seconds": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 600
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "type", "url", "enabled", "max_items"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$",
+            "maxLength": 60,
+            "description": "来源稳定标识，写入输出的 source_id。"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "type": {
+            "type": "string",
+            "enum": ["feed", "html_links", "github_trending", "hf_models", "hf_papers"],
+            "description": "feed 同时支持 RSS 2.0 与 Atom；html_links 解析官方新闻列表页；其余为相应平台的专用抓取器。"
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "description": "抓取地址；支持 {hf_base} 占位符，由环境变量 HF_ENDPOINT 或默认 https://huggingface.co 替换。"
+          },
+          "category_hint": {
+            "type": "string",
+            "enum": ["模型发布", "开源", "融资", "论文", "政策"],
+            "description": "给模型的分类倾向，不是最终分类。"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "max_items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          }
+        }
+      }
+    }
+  }
+}
