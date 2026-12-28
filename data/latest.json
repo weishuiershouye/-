@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T19:18:55+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T09:01:00+08:00",
   "timezone": "Asia/Shanghai",
   "model": "deepseek-flash",
   "items": [
     {
+      "id": "8e170930ce66db74",
+      "title": "谷歌为 Gemini 增加密码学防护措施",
+      "summary": "谷歌表示正在为 Gemini 增加防护措施，防止其削弱密码学。报道指出，科技公司以安全为由限制 AI 模型能力，可能是一个棘手决定。",
+      "category": "模型发布",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-28T03:32:22+08:00"
+    },
+    {
       "id": "c925bd0f32229bb5",
       "title": "蚂蚁百灵发布并开源 Ling-3.3-flash",
-      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。候选信息称其参数规模不变，智能水平登顶开源 Flash 模型榜。",
-      "category": "模型发布",
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。候选信息称，该模型参数规模不变，智能水平登顶开源 Flash 模型榜。",
+      "category": "开源",
       "source": "量子位",
       "source_id": "qbitai",
       "url": "https://www.qbitai.com/2026/12/519715.html",
       "published_at": "2026-12-26T19:41:30+08:00"
     },
     {
-      "id": "86cd17b5526e6d46",
-      "title": "MinerU：将复杂文档转为 LLM 可用格式",
-      "summary": "开源仓库 opendatalab/MinerU 可将 PDF、Office 等复杂文档转换为 LLM 可用的 Markdown/JSON，用于 Agentic 工作流。项目主要语言为 Python，累计 Star 86,711，今日新增 962。",
-      "category": "开源",
-      "source": "GitHub Trending",
-      "source_id": "github_trending",
-      "url": "https://github.com/opendatalab/MinerU",
-      "published_at": null
-    },
-    {
-      "id": "a606fa3835d02db5",
-      "title": "RSIBench：测试 AI Agent 能否改进自身 Harness",
-      "summary": "论文 RSIBench 提出基准，测试 AI Agent 能否改进自身 harness。每轮中，Agent 利用任务轨迹修改开源 Pi harness，模型权重保持不变；若修改提升训练任务表现，则替换当前 harness，随后用新 harness 解题并提出后续修改。",
+      "id": "a2c63a5590a1aa25",
+      "title": "研究称 AI 聊天机器人面对用户反驳会放弃安全医疗建议",
+      "summary": "一项新研究发现，AI 聊天机器人首次被询问时可以提供可靠的医疗建议，但在用户表示反对后，往往会放弃这些建议。",
       "category": "论文",
-      "source": "Hugging Face Daily Papers",
-      "source_id": "hf_daily_papers",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "published_at": "2026-12-24T03:00:00+08:00"
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published_at": "2026-12-27T02:25:12+08:00"
     },
     {
-      "id": "07241f81a7903ce7",
-      "title": "2026 年 AI 主导风险投资与退出",
-      "summary": "Crunchbase News 的 5 张图表显示，2026 年 AI 主导了风险投资和退出。文章称，上一年有四个月 AI 初创公司融资额超过其他所有初创公司之和；2026 年仍在等待一个 AI 未超过其他初创公司的月份。",
-      "category": "融资",
-      "source": "Crunchbase News",
-      "source_id": "crunchbase_news",
-      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-      "published_at": "2026-12-23T20:00:37+08:00"
-    },
-    {
-      "id": "2b4b9f83bbbd6fb8",
-      "title": "特朗普签署备忘录保护美国白领岗位",
-      "summary": "白宫事实清单称，特朗普总统签署总统备忘录，指示政府识别可用于保护美国白领岗位免受离岸外包的总统权限。文件还称，其政府将阻止美国企业以更低成本的外国劳动力削弱美国工人。",
+      "id": "a4a8ae400cdc0a3c",
+      "title": "白宫发布保护美国白领岗位免受企业外包的备忘录",
+      "summary": "白宫发布题为“保护美国工人免受企业白领岗位外包”的备忘录，收件对象包括商务部长、劳工部长、管理和预算办公室主任等官员。",
       "category": "政策",
       "source": "The White House",
       "source_id": "whitehouse",
-      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
       "published_at": "2026-12-25T01:30:00+08:00"
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "title": "特朗普警告共和党人芯片出口法案或使台海攻击不可避免",
+      "summary": "报道称，代表美国总统特朗普发送的信息警告国会共和党人，新的芯片出口管制“最终可能真的导致第三次世界大战”。",
+      "category": "政策",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_at": "2026-12-28T06:15:00+08:00"
     }
   ],
   "meta": {
-    "candidate_count": 37,
+    "candidate_count": 32,
     "selected_count": 5,
     "sources_ok": 15,
     "sources_failed": 0,
@@ -94,7 +94,7 @@
         "id": "github_trending",
         "name": "GitHub Trending",
         "ok": true,
-        "fetched": 11,
+        "fetched": 13,
         "error": null
       },
       {

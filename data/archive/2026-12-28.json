@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T09:01:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "id": "8e170930ce66db74",
+      "title": "谷歌为 Gemini 增加密码学防护措施",
+      "summary": "谷歌表示正在为 Gemini 增加防护措施，防止其削弱密码学。报道指出，科技公司以安全为由限制 AI 模型能力，可能是一个棘手决定。",
+      "category": "模型发布",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-28T03:32:22+08:00"
+    },
+    {
+      "id": "c925bd0f32229bb5",
+      "title": "蚂蚁百灵发布并开源 Ling-3.3-flash",
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。候选信息称，该模型参数规模不变，智能水平登顶开源 Flash 模型榜。",
+      "category": "开源",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "published_at": "2026-12-26T19:41:30+08:00"
+    },
+    {
+      "id": "a2c63a5590a1aa25",
+      "title": "研究称 AI 聊天机器人面对用户反驳会放弃安全医疗建议",
+      "summary": "一项新研究发现，AI 聊天机器人首次被询问时可以提供可靠的医疗建议，但在用户表示反对后，往往会放弃这些建议。",
+      "category": "论文",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published_at": "2026-12-27T02:25:12+08:00"
+    },
+    {
+      "id": "a4a8ae400cdc0a3c",
+      "title": "白宫发布保护美国白领岗位免受企业外包的备忘录",
+      "summary": "白宫发布题为“保护美国工人免受企业白领岗位外包”的备忘录，收件对象包括商务部长、劳工部长、管理和预算办公室主任等官员。",
+      "category": "政策",
+      "source": "The White House",
+      "source_id": "whitehouse",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "published_at": "2026-12-25T01:30:00+08:00"
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "title": "特朗普警告共和党人芯片出口法案或使台海攻击不可避免",
+      "summary": "报道称，代表美国总统特朗普发送的信息警告国会共和党人，新的芯片出口管制“最终可能真的导致第三次世界大战”。",
+      "category": "政策",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_at": "2026-12-28T06:15:00+08:00"
+    }
+  ],
+  "meta": {
+    "candidate_count": 32,
+    "selected_count": 5,
+    "sources_ok": 15,
+    "sources_failed": 0,
+    "sources": [
+      {
+        "id": "openai",
+        "name": "OpenAI News",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "google_ai",
+        "name": "Google AI Blog",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "anthropic_news",
+        "name": "Anthropic News",
+        "ok": true,
+        "fetched": 21,
+        "error": null
+      },
+      {
+        "id": "github_trending",
+        "name": "GitHub Trending",
+        "ok": true,
+        "fetched": 13,
+        "error": null
+      },
+      {
+        "id": "hf_trending_models",
+        "name": "Hugging Face 热门模型",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face Daily Papers",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "techcrunch_startups",
+        "name": "TechCrunch Startups",
+        "ok": true,
+        "fetched": 16,
+        "error": null
+      },
+      {
+        "id": "crunchbase_news",
+        "name": "Crunchbase News",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "qbitai",
+        "name": "量子位",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "whitehouse",
+        "name": "The White House",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "nist",
+        "name": "NIST News",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "eu_digital",
+        "name": "EU Digital Strategy",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "uk_dsit",
+        "name": "UK DSIT",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      }
+    ]
+  }
+}
