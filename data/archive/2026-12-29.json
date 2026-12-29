@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T11:41:10+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "id": "8e170930ce66db74",
+      "title": "谷歌为Gemini增加防护措施，防止削弱密码学",
+      "summary": "谷歌表示正在为Gemini增加防护措施，以防止其削弱密码学。报道指出，科技公司以安全为由限制AI模型能力可能是一个棘手决定。",
+      "category": "模型发布",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-28T03:32:22+08:00"
+    },
+    {
+      "id": "ed6f12299513f9c7",
+      "title": "openJiuwen JiuwenRouter模型路由双榜第一",
+      "summary": "openJiuwen JiuwenRouter拿下模型路由双榜第一，在质量不降的前提下实现显著降本，成本节省率最高达66.5%。",
+      "category": "模型发布",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "published_at": "2026-12-28T15:02:16+08:00"
+    },
+    {
+      "id": "256f11e8a4ca2ec2",
+      "title": "MiniMax公开AI管家Bunny底层架构",
+      "summary": "MiniMax公开AI管家Bunny底层架构，通过一条可持续数月的主对话，最多同时推进20项独立任务，一个窗口统筹20项并行任务。",
+      "category": "模型发布",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "published_at": "2026-12-28T13:51:57+08:00"
+    },
+    {
+      "id": "a2b15a690ec87041",
+      "title": "OpenAI连发8篇论文，宣称完整证明BSD猜想",
+      "summary": "OpenAI连发8篇论文，宣称完整证明BSD猜想，解题范围超出原版要求；报道称其在6天内从弱BSD推进到强BSD。",
+      "category": "论文",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "published_at": "2026-12-28T08:37:34+08:00"
+    },
+    {
+      "id": "86cd17b5526e6d46",
+      "title": "MinerU开源：将复杂文档转为LLM可用格式",
+      "summary": "开源项目opendatalab/MinerU可将PDF和Office等复杂文档转换为LLM可用的markdown/JSON，用于Agentic工作流；主要语言为Python，累计Star 88,484，今日新增1,071。",
+      "category": "开源",
+      "source": "GitHub Trending",
+      "source_id": "github_trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": null
+    }
+  ],
+  "meta": {
+    "candidate_count": 34,
+    "selected_count": 5,
+    "sources_ok": 15,
+    "sources_failed": 0,
+    "sources": [
+      {
+        "id": "openai",
+        "name": "OpenAI News",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "google_ai",
+        "name": "Google AI Blog",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "anthropic_news",
+        "name": "Anthropic News",
+        "ok": true,
+        "fetched": 21,
+        "error": null
+      },
+      {
+        "id": "github_trending",
+        "name": "GitHub Trending",
+        "ok": true,
+        "fetched": 11,
+        "error": null
+      },
+      {
+        "id": "hf_trending_models",
+        "name": "Hugging Face 热门模型",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face Daily Papers",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "techcrunch_startups",
+        "name": "TechCrunch Startups",
+        "ok": true,
+        "fetched": 16,
+        "error": null
+      },
+      {
+        "id": "crunchbase_news",
+        "name": "Crunchbase News",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "qbitai",
+        "name": "量子位",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "whitehouse",
+        "name": "The White House",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "nist",
+        "name": "NIST News",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "eu_digital",
+        "name": "EU Digital Strategy",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "uk_dsit",
+        "name": "UK DSIT",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      }
+    ]
+  }
+}
