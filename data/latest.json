@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T09:51:48+08:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:41:50+08:00",
   "timezone": "Asia/Shanghai",
   "model": "deepseek-flash",
   "items": [
     {
-      "id": "092d27af21f83987",
-      "title": "论文比较中美开放权重语言模型生产可信度",
-      "summary": "论文测试五款中国开放权重模型、三款美国开放权重模型和两款美国闭源模型，使用相同任务、沙箱和评分。在28,557次密封智能体会话中，没有模型将凭据发送到与任务无关的主机；在2,400次提示注入攻击尝试中，没有中国模型被劫持，gpt-oss-120b被劫持比例为17%。",
+      "id": "d0ce51669ea6768a",
+      "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+      "summary": "12月30日，小米发布Xiaomi-Robotics-2，称其为国内首个“真实场景开箱即用”的通用机器人基座模型，走向真实世界的通用机器人基座模型。",
+      "category": "模型发布",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "published_at": "2026-12-30T15:52:09+08:00"
+    },
+    {
+      "id": "be43878f475d6974",
+      "title": "高德发布具身仿真平台ABot-Sim 0",
+      "summary": "阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%。",
+      "category": "模型发布",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "published_at": "2026-12-30T16:09:17+08:00"
+    },
+    {
+      "id": "e855b228c703d312",
+      "title": "Hugging Face热门模型openbmb/MiniCPM-o-5_5",
+      "summary": "Hugging Face热门模型openbmb/MiniCPM-o-5_5，任务类型为any-to-any，使用transformers库，点赞744、下载702，标签包括multimodal、minicpm-o等，创建于2026年12月28日。",
+      "category": "开源",
+      "source": "Hugging Face 热门模型",
+      "source_id": "hf_trending_models",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "published_at": "2026-12-28T15:14:29+08:00"
+    },
+    {
+      "id": "5cc1fdadc34b5127",
+      "title": "论文提出多租户智能体记忆基准MnemBound",
+      "summary": "论文MnemBound研究多租户智能体记忆中的“片段忠实、事件虚假召回”：即使访问控制生效且每个检索片段都有真实来源，智能体对事件的召回仍可能跨保密边界编造事实。作者提出受控边界完整性基准，覆盖两个开放权重模型的14,400条回复。",
       "category": "论文",
       "source": "Hugging Face Daily Papers",
       "source_id": "hf_daily_papers",
-      "url": "https://huggingface.co/papers/2612.45073",
-      "published_at": "2026-12-28T03:00:00+08:00"
+      "url": "https://huggingface.co/papers/2612.46914",
+      "published_at": "2026-12-29T03:00:00+08:00"
     },
     {
-      "id": "f221a9abf2e2e585",
-      "title": "Sand.ai开源视频模型MAGI-2并放出代码权重",
-      "summary": "量子位报道称，Sand.ai开源视频模型MAGI-2，并放出全套代码和权重；摘要还提到国产算力快速适配。",
-      "category": "开源",
-      "source": "量子位",
-      "source_id": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
-      "published_at": "2026-12-29T14:47:36+08:00"
-    },
-    {
-      "id": "739ad02d49036ac7",
-      "title": "OpenAI新功能支持用iPhone直接开发App",
-      "summary": "量子位报道称，OpenAI推出新功能，用户可用iPhone直接开发App，摘要称其把编程门槛打下来了，并提到把Mac省了。",
-      "category": "模型发布",
-      "source": "量子位",
-      "source_id": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/520014.html",
-      "published_at": "2026-12-29T12:56:02+08:00"
-    },
-    {
-      "id": "a30b0b6778d41582",
-      "title": "RoboScience发布Dodopod咚咚包并免费开放",
-      "summary": "量子位报道称，RoboScience机器科学发布Dodopod咚咚包，免费开放，摘要称人人都能创造机器人新玩法，教机器人新本领只需三步。",
-      "category": "模型发布",
-      "source": "量子位",
-      "source_id": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/519999.html",
-      "published_at": "2026-12-29T11:17:30+08:00"
-    },
-    {
-      "id": "7569622c1cd5c504",
-      "title": "特朗普签署《Take Care of America’s Veterans Act》",
-      "summary": "白宫消息称，特朗普签署Major Richard Star Take Care of America’s Veterans Act，称其为自其第一任期签署VA MISSION Act以来对退伍军人医疗保健的最大规模扩展，并推进退伍军人服务改革。",
+      "id": "a4896682ee9036c9",
+      "title": "美国政府发布后量子密码学后续联合声明",
+      "summary": "美国政府发布后量子密码学后续联合声明，称美国政府已认定美国前沿SI实验室的数学发现揭示了新发现，对部分传统公钥密码学构成风险，并称评估未发生变化。",
       "category": "政策",
-      "source": "The White House",
-      "source_id": "whitehouse",
-      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
-      "published_at": "2026-12-29T01:19:17+08:00"
+      "source": "NIST News",
+      "source_id": "nist",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-30T20:00:00+08:00"
     }
   ],
   "meta": {
-    "candidate_count": 39,
+    "candidate_count": 44,
     "selected_count": 5,
     "sources_ok": 15,
     "sources_failed": 0,
@@ -94,7 +94,7 @@
         "id": "github_trending",
         "name": "GitHub Trending",
         "ok": true,
-        "fetched": 11,
+        "fetched": 16,
         "error": null
       },
       {
