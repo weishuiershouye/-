@@ -1,34 +1,14 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T09:41:50+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:54:10+08:00",
   "timezone": "Asia/Shanghai",
   "model": "deepseek-flash",
   "items": [
     {
-      "id": "d0ce51669ea6768a",
-      "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
-      "summary": "12月30日，小米发布Xiaomi-Robotics-2，称其为国内首个“真实场景开箱即用”的通用机器人基座模型，走向真实世界的通用机器人基座模型。",
-      "category": "模型发布",
-      "source": "量子位",
-      "source_id": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "published_at": "2026-12-30T15:52:09+08:00"
-    },
-    {
-      "id": "be43878f475d6974",
-      "title": "高德发布具身仿真平台ABot-Sim 0",
-      "summary": "阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%。",
-      "category": "模型发布",
-      "source": "量子位",
-      "source_id": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "published_at": "2026-12-30T16:09:17+08:00"
-    },
-    {
       "id": "e855b228c703d312",
-      "title": "Hugging Face热门模型openbmb/MiniCPM-o-5_5",
-      "summary": "Hugging Face热门模型openbmb/MiniCPM-o-5_5，任务类型为any-to-any，使用transformers库，点赞744、下载702，标签包括multimodal、minicpm-o等，创建于2026年12月28日。",
+      "title": "MiniCPM-o-5_5 多模态模型登上 Hugging Face 热门榜",
+      "summary": "Hugging Face 热门模型 openbmb/MiniCPM-o-5_5 任务类型为 any-to-any，使用 transformers 库，标签包括 onnx、safetensors、minicpmo、feature-extraction、minicpm-o、minicpm-v 与 multimodal。该模型点赞 955、下载 3182、trendingScore 800，创建时间为 2026 年 12 月 28 日。",
       "category": "开源",
       "source": "Hugging Face 热门模型",
       "source_id": "hf_trending_models",
@@ -36,19 +16,39 @@
       "published_at": "2026-12-28T15:14:29+08:00"
     },
     {
-      "id": "5cc1fdadc34b5127",
-      "title": "论文提出多租户智能体记忆基准MnemBound",
-      "summary": "论文MnemBound研究多租户智能体记忆中的“片段忠实、事件虚假召回”：即使访问控制生效且每个检索片段都有真实来源，智能体对事件的召回仍可能跨保密边界编造事实。作者提出受控边界完整性基准，覆盖两个开放权重模型的14,400条回复。",
+      "id": "01210aa155250343",
+      "title": "论文：零错误动作不等于鲁棒性，LLM 智能体陈旧状态交接研究",
+      "summary": "论文《Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents》指出，工具型智能体鲁棒性评估通常只计单一目标，对可能陈旧的交接状态会误导。研究用配对隐藏世界同时评估错误提交与完成度，发现三个 Qwen 模型错误提交率为 33% 至 100%，三个闭源模型错误提交为零但正确动作完成率分别为 0%、0% 和 53%。",
       "category": "论文",
       "source": "Hugging Face Daily Papers",
       "source_id": "hf_daily_papers",
-      "url": "https://huggingface.co/papers/2612.46914",
+      "url": "https://huggingface.co/papers/2612.45789",
       "published_at": "2026-12-29T03:00:00+08:00"
     },
     {
+      "id": "766d014b7cdac3f6",
+      "title": "论文：力引导流匹配用于多相催化剂过渡态动力学",
+      "summary": "论文《Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery》提出 CatPass 物理在环生成框架，训练数据 CatPass-239k 包含 239,000 条周期性 CI-NEB 路径，覆盖 3,296 个暴露金属间化合物晶面、四种吸附位模式、88 个模板和 55 种元素。CatPass-Unified 有 13.26M 参数，通过共享 O(3) 等变 Flow-DiT 主干运行两次流匹配。",
+      "category": "论文",
+      "source": "Hugging Face Daily Papers",
+      "source_id": "hf_daily_papers",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "published_at": "2026-12-30T03:00:00+08:00"
+    },
+    {
+      "id": "ea423bb3f986becd",
+      "title": "AI 与生物科技推动十亿美元级初创并购激增",
+      "summary": "Crunchbase 数据显示，截至 12 月中旬，今年全球已有 73 家获得风险投资支持的私营公司同意以 10 亿美元或以上估值被收购。报道称，AI 与生物科技推动了并购热潮。",
+      "category": "融资",
+      "source": "Crunchbase News",
+      "source_id": "crunchbase_news",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "published_at": "2026-12-30T20:00:35+08:00"
+    },
+    {
       "id": "a4896682ee9036c9",
-      "title": "美国政府发布后量子密码学后续联合声明",
-      "summary": "美国政府发布后量子密码学后续联合声明，称美国政府已认定美国前沿SI实验室的数学发现揭示了新发现，对部分传统公钥密码学构成风险，并称评估未发生变化。",
+      "title": "美国政府发布后量子密码后续联合声明",
+      "summary": "美国政府发布后量子密码后续联合声明，称如近期联合声明所述，美国政府已认定美国前沿 SI 实验室的数学发现揭示了新发现，对部分传统公钥密码构成风险，并称其评估没有改变。",
       "category": "政策",
       "source": "NIST News",
       "source_id": "nist",
@@ -57,7 +57,7 @@
     }
   ],
   "meta": {
-    "candidate_count": 44,
+    "candidate_count": 43,
     "selected_count": 5,
     "sources_ok": 15,
     "sources_failed": 0,
@@ -94,7 +94,7 @@
         "id": "github_trending",
         "name": "GitHub Trending",
         "ok": true,
-        "fetched": 16,
+        "fetched": 11,
         "error": null
       },
       {
