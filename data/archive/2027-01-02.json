@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:58:04+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "deepseek-flash",
+  "items": [
+    {
+      "id": "6e6461c998a341a3",
+      "title": "MatDuet：从生成视频模型提取程序化材质",
+      "summary": "论文提出 MatDuet，可从材质图像或文本提示生成可执行的程序化着色器程序。其流程用微调视频生成器作为“虚拟测角反射仪”，生成 81 帧序列，再选取六张正面重光照与六个斜视角，交替进行离散与连续优化。",
+      "category": "论文",
+      "source": "Hugging Face Daily Papers",
+      "source_id": "hf_daily_papers",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "published_at": "2026-12-30T03:00:00+08:00"
+    },
+    {
+      "id": "0b18a391246f9e99",
+      "title": "RII：用检索诱导抑制缓解 LLM 主动干扰",
+      "summary": "论文针对事实更新后语言模型常给出旧值的问题，提出无需再训练和标签的检索诱导抑制（RII），通过调整注意力降低后续对旧内容的关注。在列表中每个键更新 24 次时，Qwen2.5-7B 准确率从 0.017 升至 0.733。",
+      "category": "论文",
+      "source": "Hugging Face Daily Papers",
+      "source_id": "hf_daily_papers",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "published_at": "2026-12-30T03:00:00+08:00"
+    },
+    {
+      "id": "ea423bb3f986becd",
+      "title": "AI 与生物科技推动十亿美元级初创并购激增",
+      "summary": "Crunchbase 数据显示，截至 12 月中旬，今年全球已有 73 家获得风投支持的私营公司同意以 10 亿美元或以上估值被收购。文章称 AI 与生物科技推动了并购热潮。",
+      "category": "融资",
+      "source": "Crunchbase News",
+      "source_id": "crunchbase_news",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "published_at": "2026-12-30T20:00:35+08:00"
+    },
+    {
+      "id": "afc811269d6ab3fc",
+      "title": "Manifold AI 流形空间获超 3 亿元 A1 轮融资",
+      "summary": "Manifold AI 流形空间宣布完成超 3 亿元 A1 轮融资，并构建国产“具身 Astra”。",
+      "category": "融资",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "published_at": "2026-12-31T13:28:39+08:00"
+    },
+    {
+      "id": "a4896682ee9036c9",
+      "title": "美国政府发布后量子密码联合声明后续说明",
+      "summary": "美国政府发布后量子密码联合声明后续说明，称美国前沿 SI 实验室的数学发现揭示了一些新发现，对部分传统公钥密码构成风险；声明表示美方评估没有改变。",
+      "category": "政策",
+      "source": "NIST News",
+      "source_id": "nist",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-30T20:00:00+08:00"
+    }
+  ],
+  "meta": {
+    "candidate_count": 41,
+    "selected_count": 5,
+    "sources_ok": 15,
+    "sources_failed": 0,
+    "sources": [
+      {
+        "id": "openai",
+        "name": "OpenAI News",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "google_ai",
+        "name": "Google AI Blog",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "ok": true,
+        "fetched": 24,
+        "error": null
+      },
+      {
+        "id": "anthropic_news",
+        "name": "Anthropic News",
+        "ok": true,
+        "fetched": 21,
+        "error": null
+      },
+      {
+        "id": "github_trending",
+        "name": "GitHub Trending",
+        "ok": true,
+        "fetched": 15,
+        "error": null
+      },
+      {
+        "id": "hf_trending_models",
+        "name": "Hugging Face 热门模型",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face Daily Papers",
+        "ok": true,
+        "fetched": 8,
+        "error": null
+      },
+      {
+        "id": "techcrunch_ai",
+        "name": "TechCrunch AI",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "techcrunch_startups",
+        "name": "TechCrunch Startups",
+        "ok": true,
+        "fetched": 16,
+        "error": null
+      },
+      {
+        "id": "crunchbase_news",
+        "name": "Crunchbase News",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "qbitai",
+        "name": "量子位",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "whitehouse",
+        "name": "The White House",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "nist",
+        "name": "NIST News",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      },
+      {
+        "id": "eu_digital",
+        "name": "EU Digital Strategy",
+        "ok": true,
+        "fetched": 10,
+        "error": null
+      },
+      {
+        "id": "uk_dsit",
+        "name": "UK DSIT",
+        "ok": true,
+        "fetched": 20,
+        "error": null
+      }
+    ]
+  }
+}
